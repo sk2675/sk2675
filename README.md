@@ -4,7 +4,7 @@ I'm **Simon Krumböck** — a 19-year-old founder & developer from Munich, build
 
 ## 🚀 What I'm Building
 
-### [AreaGo](https://github.com/sk2675/areago-app) — Founder & Full-Stack Developer
+### [AreaGo](https://www.areago.de) — Founder & Full-Stack Developer
 
 An all-in-one platform for offline marketing campaign management — from field staff coordination to crowd-sourced distribution.
 
@@ -34,4 +34,4 @@ An all-in-one platform for offline marketing campaign management — from field 
 ## 🌐 Connect With Me
 
 - [simon-krumboeck.de](https://simon-krumboeck.de)
-- [LinkedIn]((https://www.linkedin.com/in/simon-krumboeck/))
+- [LinkedIn](https://www.linkedin.com/in/simon-krumboeck/)
