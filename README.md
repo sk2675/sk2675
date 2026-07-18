@@ -22,7 +22,6 @@ An all-in-one platform for offline marketing campaign management — from field 
 
 ## 🤝 Community & Volunteering
 
-- **1. Vorsitzender** — Jusos Pfaffenhofen (since Feb 2025)
 - **Mitglied** — Young Founders Network (since Jun 2024)
 - **Beisitzer** — Open Project e.V. (since Aug 2024)
 - **Kassier & Mitgründer** — MTV Pfaffenhofen Schach (since Jan 2024)
@@ -35,4 +34,4 @@ An all-in-one platform for offline marketing campaign management — from field 
 ## 🌐 Connect With Me
 
 - [simon-krumboeck.de](https://simon-krumboeck.de)
-- [LinkedIn](https://www.linkedin.com/in/simon-krumb%C3%B6ck)
+- [LinkedIn]((https://www.linkedin.com/in/simon-krumboeck/))
