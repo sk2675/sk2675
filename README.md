@@ -11,8 +11,6 @@ An all-in-one platform for offline marketing campaign management — from field 
 - **AreaGo for Business** — Plan, assign, and track poster campaigns, flyer distribution, and door-to-door marketing across teams
 - **AreaGo Crowd** — Gig-economy marketplace for offline marketing tasks with verification & payment flows
 
-**Tech Stack:** Next.js 16 · React 19 · TypeScript · Tailwind CSS · Supabase (PostgreSQL + Auth + RLS) · Mapbox GL · Stripe · Flutter (mobile)
-
 ## 🛠️ Tech I Work With
 
 `TypeScript` `React` `Next.js` `Flutter` `Dart` `PostgreSQL` `Supabase` `Tailwind CSS` `Stripe` `Mapbox GL` `Node.js`
