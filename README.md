@@ -1,6 +1,6 @@
 # Hi, I'm Simon 👋
 
-I'm **Simon Krumböck** — a 19-year-old founder & developer from Munich, building the future of offline marketing coordination.
+I'm **Simon Krumböck** — a 20-year-old founder & developer from Munich, building the future of offline marketing coordination.
 
 ## 🚀 What I'm Building
 
